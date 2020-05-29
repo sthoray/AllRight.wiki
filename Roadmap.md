@@ -1,12 +1,12 @@
 # Alpha Release
 ## Features
-* [x] Splash screen activity: wellcome launch screen
-* [x] Explore activity: list featured categories
-* [ ] Search activity: list of listings contained in one category
+* [x] Splash screen activity
+* [x] Explore activity
+* [ ] Search activity
 * [ ] Open listing from search result in browser
 
 ## Design
-- Create an [adaptive icon](https://developer.android.com/guide/practices/ui_guidelines/icon_design_adaptive)
+- Use an [adaptive icon](https://developer.android.com/guide/practices/ui_guidelines/icon_design_adaptive)
 - Use a consistent style with [themes](https://developer.android.com/guide/topics/ui/look-and-feel/themes)
 
 ## Misc
@@ -16,10 +16,10 @@
 
 # Planned development
 ## Features
-- Listing activity: display information for a given listing
+- Listing activity
 - Filter search results
 - Switch between market place and second hand
-- Browse activity: browse via all categories
+- Browse activity
 - Search filters
 - Account login
 
