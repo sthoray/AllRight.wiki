@@ -10,9 +10,9 @@
 - Use a consistent style with [themes](https://developer.android.com/guide/topics/ui/look-and-feel/themes)
 
 ## Misc
-* [ ] Unit tests
-* [x] UI tests
-* [ ] Documentation
+- Unit tests
+- UI tests
+- Documentation
 
 # Planned development
 ## Features
